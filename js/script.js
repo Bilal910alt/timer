@@ -71,14 +71,17 @@ stopwatch__btn.addEventListener('click', () => {
         stopwatch__btn.innerHTML = "stop";
         tabsLink__span.classList.add('active')
     }
-    else if (stopwatch__btn.innerHMTL === "stop") {
+    else if (stopwatch__btn.innerHTML === "stop") {
         stopwatch__btn.innerHTML = "clear";
         tabsLink__span.classList.add('active_clear')
     }
-    else {stopwatch__btn.innerHTML = "start";
-        clear();
-        tabsLink__span.classList.remove('active_clear')
+    else if(stopwatch__btn.innerHTML === "clear") {
+        stopwatch__btn.innerHTML = "start";
+        clear()
         tabsLink__span.classList.remove('active')
+        tabsLink__span.classList.remove('active_clear')
+
+
 
     }
 
